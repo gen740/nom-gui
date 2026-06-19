@@ -28,7 +28,7 @@ hundreds of thousands of lines doesn't bog down the UI.
 ## Usage
 
 ```sh
-nix run github:you/nom-gui#nom-gui -- build .
+nix run github:gen740/nom-gui#nom-gui -- build .
 # or, in this repo:
 nix run .#nom-gui -- build .
 ```
